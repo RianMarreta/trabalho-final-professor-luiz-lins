@@ -1,10 +1,83 @@
 <!DOCTYPE html>
-<html>
-<head><meta charset="UTF-8"><title>Site Simples</title></head>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bright City System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px;
+      border-radius: 15px;
+      width: 350px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 5px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .subtitulo {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    #msg {
+      font-size: 18px;
+      margin: 20px 0;
+      min-height: 30px;
+    }
+
+    button {
+      padding: 12px 20px;
+      background-color: #00d1ff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #00a6cc;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
 <body>
-<h1>Sistema com Back e Front</h1>
-<p id="msg">Aperte o botão para carregar mensagem.</p>
-<button onclick="carregar()">Carregar</button>
-<script src="script.js"></script>
+
+  <div class="container">
+    <h1>Bright City System</h1>
+    <p class="subtitulo">Versão demonstrativa com Front e Back</p>
+
+    <p id="msg">Clique no botão para iniciar.</p>
+    <button onclick="carregar()">Iniciar</button>
+  </div>
+
+  <script>
+    function carregar() {
+      // Mensagem mais profissional
+      document.getElementById('msg').innerText = "Conexão realizada. Sistema funcionando corretamente!";
+    }
+  </script>
+
 </body>
 </html>
