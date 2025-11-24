@@ -69,14 +69,14 @@
     <p class="subtitulo">Versão demonstrativa com Front e Back</p>
 
     <p id="msg">Clique no botão para iniciar.</p>
-    <button onclick="carregar()">Iniciar</button>
+    <button id="btnIniciar">Iniciar</button>
   </div>
 
   <script>
-    function carregar() {
-      // Mensagem mais profissional
-      document.getElementById('msg').innerText = "Conexão realizada. Sistema funcionando corretamente!";
-    }
+    document.getElementById("btnIniciar").addEventListener("click", function () {
+      document.getElementById('msg').innerText =
+        "Conexão realizada. Sistema funcionando corretamente!";
+    });
   </script>
 
 </body>
